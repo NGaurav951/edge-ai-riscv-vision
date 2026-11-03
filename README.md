@@ -262,6 +262,6 @@ This project is released under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## Author
 
-**Nikhil Gaurav**
+**BTECH ECE PRIYANSHU SAYALA *
 
-GitHub: [@NGAURAV951](https://github.com/NGAURAV951)
+GitHub: [@PSAYALA123](https://github.com/@PSAYALA123)
