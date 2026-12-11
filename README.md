@@ -262,6 +262,6 @@ This project is released under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## Author
 
-**BTECH ECE NIKHIL GAURAV *
+BTECH ECE NIKHIL GAURAV
 
 GitHub: [@NGaurav951](https://github.com/@NGaurav951)
